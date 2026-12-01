@@ -1,5 +1,7 @@
 import type {
   AudienceRole,
+  CurriculumBookMapping,
+  CurriculumPillar,
   FaqItem,
   HeroStat,
   NavItem,
@@ -39,16 +41,16 @@ export const ASSET_IMAGES = {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Keunggulan', href: '#keunggulan' },
+  { label: 'Kurikulum', href: '#kurikulum' },
   { label: 'Intip Isi 16 pt', href: '#intip-isi' },
-  { label: 'Coba MociPDF', href: '#mocipdf' },
+  { label: 'MociPDF', href: '#mocipdf' },
   { label: 'Pilihan Paket', href: '#paket' },
-  { label: 'FAQ', href: '#faq' },
 ];
 
 export const HERO_STATS: HeroStat[] = [
   { value: '133 Hal', label: '3 Mapel Utama + Kunci' },
   { value: '16 pt', label: 'Huruf Besar Ramah Mata' },
-  { value: 'Eco-Print', label: 'Hemat Tinta Printer A4' },
+  { value: 'Fase A', label: 'Sesuai Buku Resmi Diknas' },
   { value: 'MociPDF', label: 'Coret di HP/Tablet Gratis' },
 ];
 
@@ -70,7 +72,7 @@ export const ROLE_BENEFITS: Record<AudienceRole, RoleBenefit[]> = {
       id: 'ortu-routine',
       icon: 'clock',
       title: 'Cukup 15 Menit Sehari, Ada Kunci Jawaban',
-      desc: 'Materi urut sesuai Kurikulum Merdeka lengkap dengan kunci jawaban sehingga orang tua mudah mendampingi tanpa bingung.',
+      desc: 'Materi urut sesuai Kurikulum Merdeka & buku panduan Diknas lengkap dengan kunci jawaban sehingga orang tua mudah mendampingi.',
     },
   ],
   guru: [
@@ -84,7 +86,7 @@ export const ROLE_BENEFITS: Record<AudienceRole, RoleBenefit[]> = {
       id: 'guru-lkpd',
       icon: 'layers',
       title: 'Siap Pakai untuk LKPD, PR & Remedial',
-      desc: 'Tersedia 133 halaman mencakup Matematika, Bahasa Indonesia, dan Pendidikan Pancasila lengkap untuk 2 semester.',
+      desc: 'Tersedia 133 halaman mencakup Matematika, Bahasa Indonesia, dan Pendidikan Pancasila lengkap untuk 2 semester sesuai alur buku Kemendikbudristek.',
     },
     {
       id: 'guru-projector',
@@ -94,6 +96,51 @@ export const ROLE_BENEFITS: Record<AudienceRole, RoleBenefit[]> = {
     },
   ],
 };
+
+export const CURRICULUM_PILLARS: CurriculumPillar[] = [
+  {
+    number: '01',
+    title: 'Urutan Materi Sejalan Pelajaran Sekolah',
+    desc: 'Topik latihan mengikuti alur Semester 1 dan Semester 2 di buku paket resmi Diknas, sehingga anak mengulang materi yang benar-benar sedang diajarkan guru.',
+  },
+  {
+    number: '02',
+    title: 'Mengacu Capaian Pembelajaran (CP) Fase A',
+    desc: 'Tingkat kesulitan, kosakata, dan bantuan visual disesuaikan dengan tahap transisi TK ke SD kelas 1 agar anak paham konsep, bukan sekadar menghafal.',
+  },
+  {
+    number: '03',
+    title: 'Pendamping Praktis Buku Paket & LKPD Guru',
+    desc: 'Orang tua mudah mencocokkan latihan dengan bab di buku sekolah, sedangkan guru dapat memakainya langsung untuk latihan kelas, PR, maupun asesmen formatif.',
+  },
+];
+
+export const CURRICULUM_BOOK_MAPPINGS: CurriculumBookMapping[] = [
+  {
+    subject: 'Matematika Kelas 1 SD',
+    pages: '41 Halaman',
+    officialReference:
+      'Mengacu Buku Siswa & Buku Panduan Guru Matematika Kelas 1 Kurikulum Merdeka (Kemendikbudristek)',
+    scope:
+      'Bilangan 1–20, Bingkai Sepuluh, penjumlahan & pengurangan bertahap, bangun datar, pola, dan pengukuran dasar.',
+  },
+  {
+    subject: 'Bahasa Indonesia Kelas 1 SD',
+    pages: '58 Halaman',
+    officialReference:
+      'Mengacu Buku Siswa "Bahasa Indonesia: Aku Bisa!" Kelas 1 Kurikulum Merdeka (Kemendikbudristek)',
+    scope:
+      'Pengenalan bunyi & suku kata bertahap (ba-bi-bu-be-bo, ka-ki-ku-ke-ko, dst.), kosakata harian, menulis huruf/kata, dan pemahaman cerita pendek.',
+  },
+  {
+    subject: 'Pendidikan Pancasila Kelas 1 SD',
+    pages: '37 Halaman',
+    officialReference:
+      'Mengacu Buku Panduan Pendidikan Pancasila Kelas 1 Kurikulum Merdeka (Kemendikbudristek / BPIP)',
+    scope:
+      'Lambang Garuda & 5 sila Pancasila, aturan di rumah dan sekolah, identitas diri & keberagaman teman, serta sikap gotong royong.',
+  },
+];
 
 export const SUBJECT_ORDER: SubjectKey[] = ['mtk', 'bindo', 'pancasila'];
 
@@ -182,7 +229,7 @@ export const FULL_PACKAGE_POINTS: Array<{
     emphasis: 'Kunci Jawaban & Panduan Orang Tua/Guru',
   },
   {
-    text: 'Selaras buku resmi Kemendikbud Kurikulum Merdeka Kelas 1 SD',
+    text: 'Selaras buku panduan resmi Diknas (Kemendikbudristek) Kurikulum Merdeka Kelas 1 SD',
   },
   {
     text: 'Bebas cetak ulang untuk anak di rumah atau siswa di kelas + akses gratis',
@@ -191,6 +238,11 @@ export const FULL_PACKAGE_POINTS: Array<{
 ];
 
 export const SPEC_ROWS: SpecRow[] = [
+  {
+    aspect: 'Acuan Kurikulum',
+    freeEdition: 'Kurikulum Merdeka Fase A · Buku Panduan Diknas',
+    fullBundle: 'Kurikulum Merdeka Fase A · Buku Panduan Diknas (2 Semester)',
+  },
   {
     aspect: 'Jumlah Halaman',
     freeEdition: '33 halaman (10 hal/mapel + pengantar)',
@@ -227,9 +279,9 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: 'kurikulum',
-    question: 'Apakah materinya sesuai dengan Kurikulum Merdeka terbaru?',
+    question: 'Apakah materinya sesuai dengan Kurikulum Merdeka & buku Diknas?',
     answer:
-      'Ya. Seluruh lembar kerja Matematika, Bahasa Indonesia, dan Pendidikan Pancasila disusun mengacu pada alur pembelajaran Kelas 1 SD Kurikulum Merdeka.',
+      'Ya. Seluruh lembar kerja Matematika, Bahasa Indonesia, dan Pendidikan Pancasila disusun mengacu langsung pada Capaian Pembelajaran Fase A Kurikulum Merdeka serta buku siswa dan buku panduan guru resmi dari Diknas (Kemendikbudristek) Kelas 1 SD.',
   },
   {
     id: 'lisensi-guru',

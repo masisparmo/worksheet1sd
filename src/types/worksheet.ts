@@ -67,3 +67,16 @@ export interface Stroke {
   width: number;
   points: Point[];
 }
+
+export interface CurriculumPillar {
+  number: string;
+  title: string;
+  desc: string;
+}
+
+export interface CurriculumBookMapping {
+  subject: string;
+  pages: string;
+  officialReference: string;
+  scope: string;
+}

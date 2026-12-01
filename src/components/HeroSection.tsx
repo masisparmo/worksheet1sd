@@ -13,7 +13,7 @@ export function HeroSection() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div className="lg:col-span-7">
           <p className="text-xs font-bold tracking-wider text-brand-800 uppercase">
-            Kurikulum Merdeka · Huruf Besar 16 pt · Tanpa Printer
+            Kurikulum Merdeka · Acuan Buku Resmi Diknas · Huruf Besar 16 pt
           </p>
 
           <h1 className="text-balance mt-4 font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl lg:leading-[1.12]">
@@ -27,9 +27,14 @@ export function HeroSection() {
             <strong className="font-semibold text-slate-800">
               Matematika, Bahasa Indonesia, dan Pendidikan Pancasila
             </strong>{' '}
-            (133 halaman A4 Eco-Print) dilengkapi web app gratis{' '}
+            (133 halaman A4 Eco-Print) yang disusun mengacu pada{' '}
+            <strong className="font-semibold text-slate-800">
+              Kurikulum Merdeka &amp; buku panduan resmi Diknas
+              (Kemendikbudristek)
+            </strong>
+            , dilengkapi web app gratis{' '}
             <strong className="font-semibold text-slate-800">MociPDF</strong>{' '}
-            agar anak bisa mencoret jawaban langsung di tablet atau laptop.
+            untuk dicoret langsung di tablet atau laptop.
           </p>
 
           <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

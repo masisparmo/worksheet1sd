@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { AudienceSection } from './components/AudienceSection';
+import { CurriculumSection } from './components/CurriculumSection';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
@@ -35,6 +36,7 @@ export default function App() {
       <main id="top">
         <HeroSection />
         <AudienceSection />
+        <CurriculumSection />
         <SubjectPreviewSection onZoomPreview={setZoomSubject} />
         <MociPdfSection
           onCopyMociLink={handleCopyMociLink}
