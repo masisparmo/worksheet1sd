@@ -30,11 +30,11 @@ export const CONTACT_INFO = {
 } as const;
 
 export const ASSET_IMAGES = {
-  coverFull: '/images/cover-full.jpg',
-  coverFree: '/images/cover-free.jpg',
-  previewMtk: '/images/preview-mtk.jpg',
-  previewBindo: '/images/preview-bindo.jpg',
-  previewPancasila: '/images/preview-pancasila.jpg',
+  coverFull: './images/cover-full.jpg',
+  coverFree: './images/cover-free.jpg',
+  previewMtk: './images/preview-mtk.jpg',
+  previewBindo: './images/preview-bindo.jpg',
+  previewPancasila: './images/preview-pancasila.jpg',
 } as const;
 
 export const NAV_ITEMS: NavItem[] = [
