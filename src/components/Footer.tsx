@@ -16,7 +16,8 @@ export function Footer() {
               <strong className="font-semibold text-slate-200">
                 {CONTACT_INFO.author}
               </strong>{' '}
-              · Kurikulum Merdeka · 16 pt Eco-Print A4
+              · 20 Bab · 374 Hal · Kurikulum Merdeka · 16 pt Eco-Print A4 · ©
+              2026
             </p>
           </div>
         </div>

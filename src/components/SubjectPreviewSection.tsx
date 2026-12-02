@@ -110,10 +110,23 @@ export function SubjectPreviewSection({
                 ))}
               </ul>
 
-              <div className="mt-6 rounded-xl border border-brand-200 bg-brand-50/70 p-4 text-xs leading-relaxed text-brand-900">
-                <strong>Catatan Eco-Print A4:</strong> Semua halaman didesain
-                dengan latar putih bersih, garis tegas, dan huruf 16 pt sehingga
-                hasil cetak hitam-putih maupun warna tetap sangat jelas serta
+              <div className="mt-5 border-t border-slate-200/80 pt-4">
+                <p className="text-xs font-bold tracking-wider text-slate-500 uppercase tabular-nums">
+                  Daftar Bab Lengkap ({current.chaptersCount})
+                </p>
+                <ol className="mt-2.5 grid gap-x-4 gap-y-1.5 text-xs text-slate-700 tabular-nums sm:grid-cols-2">
+                  {current.chapters.map((chapter) => (
+                    <li key={chapter} className="leading-snug">
+                      {chapter}
+                    </li>
+                  ))}
+                </ol>
+              </div>
+
+              <div className="mt-5 rounded-xl border border-brand-200 bg-brand-50/70 p-4 text-xs leading-relaxed text-brand-900">
+                <strong>Catatan Eco-Print A4:</strong> Semua halaman memakai
+                huruf seragam 16 pt tanpa header atas yang mengganggu fokus,
+                latar putih bersih, dan ilustrasi orisinal ramah cetak sehingga
                 hemat tinta.
               </div>
             </div>

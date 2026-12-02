@@ -22,11 +22,13 @@ export interface SubjectDetail {
   tabLabel: string;
   badge: string;
   pages: number;
+  chaptersCount: string;
   title: string;
   desc: string;
   imageSrc: string;
   imageAlt: string;
   points: string[];
+  chapters: string[];
 }
 
 export interface SpecRow {
@@ -79,4 +81,11 @@ export interface CurriculumBookMapping {
   pages: string;
   officialReference: string;
   scope: string;
+  chapters: string[];
+}
+
+export interface SemesterSchedule {
+  semester: string;
+  period: string;
+  plan: string[];
 }

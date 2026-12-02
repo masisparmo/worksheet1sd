@@ -17,14 +17,19 @@ export function SpecificationsSection() {
           <p className="mt-3 text-sm leading-relaxed text-slate-700 sm:text-base">
             <strong>Seri Belajar Bersama Moci Kelas 1 SD</strong> (disusun
             oleh <strong>{CONTACT_INFO.author}</strong>) adalah bundel lembar
-            kerja (worksheet/LKPD) berformat <strong>PDF A4 Eco-Print</strong>{' '}
-            dengan <strong>huruf besar 16 pt</strong> yang disusun selaras{' '}
-            <strong>Kurikulum Merdeka Fase A</strong> untuk 3 mata pelajaran
-            inti: <strong>Matematika (41 halaman)</strong>,{' '}
-            <strong>Bahasa Indonesia (58 halaman)</strong>, dan{' '}
-            <strong>Pendidikan Pancasila (37 halaman)</strong>. Paket ini dapat
-            dicetak hemat tinta atau dikerjakan langsung tanpa printer melalui
-            aplikasi web gratis <strong>MociPDF</strong> (
+            kerja (worksheet/LKPD) sebanyak <strong>374 halaman</strong> (20 bab
+            lengkap Semester 1 &amp; 2) berformat{' '}
+            <strong>PDF A4 Eco-Print</strong> dengan{' '}
+            <strong>huruf besar 16 pt</strong> yang disusun selaras buku resmi{' '}
+            <strong>Kemendikbudristek (2022/2023) &amp; BPIP (2023)</strong>{' '}
+            untuk 3 mata pelajaran inti:{' '}
+            <strong>Matematika (8 Bab · 117 halaman)</strong>,{' '}
+            <strong>Bahasa Indonesia (8 Bab · 133 halaman)</strong>, dan{' '}
+            <strong>Pendidikan Pancasila (4 Bab · 76 halaman)</strong>, ditambah{' '}
+            <strong>37 halaman Kunci Jawaban 16 pt tersinkron</strong> serta{' '}
+            <strong>Bonus Sertifikat Bintang Kelas 1 SD</strong>. Paket ini
+            dapat dicetak hemat tinta atau dikerjakan langsung tanpa printer
+            melalui aplikasi web gratis <strong>MociPDF</strong> (
             <a
               href={EXTERNAL_LINKS.mociPdf}
               target="_blank"
@@ -44,10 +49,10 @@ export function SpecificationsSection() {
                     Aspek Spesifikasi
                   </th>
                   <th scope="col" className="px-4 py-3 font-bold">
-                    Edisi Gratis (Sampel)
+                    Edisi Gratis (62 Hal)
                   </th>
                   <th scope="col" className="px-4 py-3 font-bold">
-                    Paket Lengkap 3-in-1
+                    Paket Lengkap 3-in-1 (374 Hal)
                   </th>
                 </tr>
               </thead>

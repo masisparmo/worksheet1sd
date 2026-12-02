@@ -38,21 +38,21 @@ export function PackagesSection() {
             <div>
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-amber-800 uppercase">
-                    Edisi Gratis · Sampel
+                  <p className="text-xs font-bold tracking-wider text-amber-800 uppercase tabular-nums">
+                    Edisi Gratis · Bab 1 Utuh + Kunci
                   </p>
                   <h3 className="mt-2 font-display text-xl font-extrabold text-slate-900 sm:text-2xl">
-                    Free Worksheet 3-in-1 (33 Halaman)
+                    Edisi Gratis 3-in-1 (62 Halaman)
                   </h3>
                   <p className="mt-1 text-sm text-slate-600">
-                    Cocok untuk menguji kenyamanan ukuran huruf 16 pt &amp;
-                    respon anak sebelum membeli.
+                    Berisi Bab 1 utuh + Kunci Jawaban 16 pt untuk 3 mapel —
+                    cocok menguji kualitas edisi baru sebelum membeli.
                   </p>
                 </div>
                 <SafeImage
                   src={ASSET_IMAGES.coverFree}
-                  alt="Sampul Edisi Gratis 33 Halaman Worksheet Moci Kelas 1 SD"
-                  fallbackLabel="Sampul 33 Hal"
+                  alt="Sampul Edisi Gratis 62 Halaman Worksheet Moci Kelas 1 SD"
+                  fallbackLabel="Sampul 62 Hal"
                   className="hidden h-28 w-20 shrink-0 rounded-lg border border-slate-200 object-cover shadow-sm sm:block"
                 />
               </div>
@@ -87,7 +87,7 @@ export function PackagesSection() {
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-5 py-3.5 text-sm font-bold text-white transition hover:bg-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2"
               >
                 <Download className="h-4 w-4" aria-hidden="true" />
-                Unduh Gratis 33 Halaman di Lynk.id
+                Unduh Gratis 62 Halaman di Lynk.id
               </a>
             </div>
           </article>
@@ -97,21 +97,21 @@ export function PackagesSection() {
             <div>
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-brand-800 uppercase">
-                    Paket Lengkap 3-in-1 · 2 Semester
+                  <p className="text-xs font-bold tracking-wider text-brand-800 uppercase tabular-nums">
+                    Paket Lengkap 3-in-1 · 20 Bab (Sem. 1 &amp; 2)
                   </p>
                   <h3 className="mt-2 font-display text-xl font-extrabold text-slate-900 sm:text-2xl">
-                    Mega-Bundel 133 Halaman + Kunci Jawaban
+                    Mega-Bundel 374 Halaman (20 Bab + Kunci Jawaban)
                   </h3>
                   <p className="mt-1 text-sm text-slate-600">
                     Solusi latihan tuntas 1 tahun ajaran penuh untuk rumah
-                    maupun kelas.
+                    maupun kelas, plus Sertifikat Bintang Kelas 1 SD.
                   </p>
                 </div>
                 <SafeImage
                   src={ASSET_IMAGES.coverFull}
-                  alt="Sampul Paket Lengkap 133 Halaman Worksheet Moci Kelas 1 SD"
-                  fallbackLabel="Sampul 133 Hal"
+                  alt="Sampul Paket Lengkap 374 Halaman Worksheet Moci Kelas 1 SD Edisi Revisi"
+                  fallbackLabel="Sampul 374 Hal"
                   className="hidden h-28 w-20 shrink-0 rounded-lg border border-slate-200 object-cover shadow-sm sm:block"
                 />
               </div>

@@ -13,7 +13,7 @@ export function HeroSection() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
         <div className="lg:col-span-7">
           <p className="text-xs font-bold tracking-wider text-brand-800 uppercase">
-            Kurikulum Merdeka · Acuan Buku Resmi Diknas · Huruf Besar 16 pt
+            Kurikulum Merdeka · 20 Bab (374 Hal) · Huruf Besar 16 pt
           </p>
 
           <h1 className="text-balance mt-4 font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl lg:leading-[1.12]">
@@ -27,10 +27,10 @@ export function HeroSection() {
             <strong className="font-semibold text-slate-800">
               Matematika, Bahasa Indonesia, dan Pendidikan Pancasila
             </strong>{' '}
-            (133 halaman A4 Eco-Print) yang disusun mengacu pada{' '}
+            (374 halaman · 20 bab lengkap untuk 2 semester + Kunci Jawaban 16 pt
+            &amp; Sertifikat Bintang) yang disusun mengacu buku resmi{' '}
             <strong className="font-semibold text-slate-800">
-              Kurikulum Merdeka &amp; buku panduan resmi Diknas
-              (Kemendikbudristek)
+              Kemendikbudristek (2022/2023) &amp; BPIP (2023)
             </strong>
             , dilengkapi web app gratis{' '}
             <strong className="font-semibold text-slate-800">MociPDF</strong>{' '}
@@ -45,7 +45,7 @@ export function HeroSection() {
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-warm-600 px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-orange-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-600 focus-visible:ring-offset-2"
             >
               <Gift className="h-4 w-4" aria-hidden="true" />
-              Unduh Edisi Gratis 33 Halaman
+              Unduh Edisi Gratis 62 Halaman
             </a>
             <a
               href={EXTERNAL_LINKS.fullLynk}
@@ -93,8 +93,8 @@ export function HeroSection() {
             />
             <div className="relative rounded-2xl border border-slate-200 bg-white p-4 book-shadow">
               <div className="flex items-center justify-between pb-3 text-xs">
-                <span className="font-bold tracking-wide text-brand-800 uppercase">
-                  Edisi Lengkap 3-in-1
+                <span className="font-bold tracking-wide text-brand-800 uppercase tabular-nums">
+                  Edisi Lengkap 3-in-1 · 20 Bab
                 </span>
                 <span className="font-semibold text-slate-500">
                   Karya {CONTACT_INFO.author}
@@ -102,8 +102,8 @@ export function HeroSection() {
               </div>
               <SafeImage
                 src={ASSET_IMAGES.coverFull}
-                alt="Sampul Paket Lengkap Worksheet dan LKPD Kelas 1 SD 3-in-1 Belajar Bersama Moci"
-                fallbackLabel="Sampul Edisi Lengkap 3-in-1 (133 Hal)"
+                alt="Sampul Paket Lengkap Worksheet dan LKPD Kelas 1 SD 3-in-1 Belajar Bersama Moci Edisi Revisi 374 Halaman"
+                fallbackLabel="Sampul Edisi Lengkap 3-in-1 (374 Hal)"
                 loading="eager"
                 className="h-auto w-full max-w-full rounded-xl border border-slate-100 object-cover"
               />
@@ -111,7 +111,9 @@ export function HeroSection() {
                 <span className="font-semibold text-slate-700">
                   Matematika · B. Indonesia · Pancasila
                 </span>
-                <span className="font-bold text-brand-700">PDF A4</span>
+                <span className="font-bold text-brand-700 tabular-nums">
+                  374 Hal · 16 pt
+                </span>
               </div>
             </div>
           </div>

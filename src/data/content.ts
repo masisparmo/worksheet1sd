@@ -7,6 +7,7 @@ import type {
   NavItem,
   PenColorOption,
   RoleBenefit,
+  SemesterSchedule,
   SpecRow,
   SubjectDetail,
   SubjectKey,
@@ -19,7 +20,7 @@ export const EXTERNAL_LINKS = {
   mociPdf: 'https://mocipdf.isparmo.com',
   whatsappBase: 'https://wa.me/628121083060',
   whatsappFreeRequest:
-    'https://wa.me/628121083060?text=Halo%20Pak%20Isparmo%2C%20saya%20mau%20minta%20Edisi%20Gratis%2033%20Halaman%20Worksheet%20Moci%20Kelas%201%20SD',
+    'https://wa.me/628121083060?text=Halo%20Pak%20Isparmo%2C%20saya%20mau%20minta%20Edisi%20Gratis%2062%20Halaman%20Worksheet%20Moci%20Kelas%201%20SD',
   email: 'mailto:mail@isparmo.com',
 } as const;
 
@@ -32,11 +33,11 @@ export const CONTACT_INFO = {
 } as const;
 
 export const ASSET_IMAGES = {
-  coverFull: './images/cover-full.jpg',
-  coverFree: './images/cover-free.jpg',
-  previewMtk: './images/preview-mtk.jpg',
-  previewBindo: './images/preview-bindo.jpg',
-  previewPancasila: './images/preview-pancasila.jpg',
+  coverFull: './images/cover-full.jpg?v=2',
+  coverFree: './images/cover-free.jpg?v=2',
+  previewMtk: './images/preview-mtk.jpg?v=2',
+  previewBindo: './images/preview-bindo.jpg?v=2',
+  previewPancasila: './images/preview-pancasila.jpg?v=2',
 } as const;
 
 export const NAV_ITEMS: NavItem[] = [
@@ -48,9 +49,9 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 export const HERO_STATS: HeroStat[] = [
-  { value: '133 Hal', label: '3 Mapel Utama + Kunci' },
+  { value: '374 Hal', label: '20 Bab · 3 Mapel + Kunci' },
   { value: '16 pt', label: 'Huruf Besar Ramah Mata' },
-  { value: 'Fase A', label: 'Sesuai Buku Resmi Diknas' },
+  { value: 'Fase A', label: 'Acuan Buku Kemendikbud' },
   { value: 'MociPDF', label: 'Coret di HP/Tablet Gratis' },
 ];
 
@@ -60,7 +61,7 @@ export const ROLE_BENEFITS: Record<AudienceRole, RoleBenefit[]> = {
       id: 'ortu-font',
       icon: 'eye',
       title: 'Huruf Besar 16 pt, Anak Tidak Cepat Lelah',
-      desc: 'Teks soal jelas dan lapang sehingga anak kelas 1 yang baru lancar membaca tidak pusing melihat huruf kecil rapat-rapat.',
+      desc: 'Teks soal seragam 16 pt yang lapang dan bersih (tanpa header atas yang mengganggu fokus) sehingga anak kelas 1 lebih percaya diri membaca soal sendiri.',
     },
     {
       id: 'ortu-tablet',
@@ -71,8 +72,8 @@ export const ROLE_BENEFITS: Record<AudienceRole, RoleBenefit[]> = {
     {
       id: 'ortu-routine',
       icon: 'clock',
-      title: 'Cukup 15 Menit Sehari, Ada Kunci Jawaban',
-      desc: 'Materi urut sesuai Kurikulum Merdeka & buku panduan Diknas lengkap dengan kunci jawaban sehingga orang tua mudah mendampingi.',
+      title: 'Cukup 1–2 Halaman Sehari, Kunci Jawaban 16 pt',
+      desc: 'Cukup 10–15 menit sehari lengkap dengan Petunjuk Orang Tua, Bintang Belajarku, dan 37 halaman Kunci Jawaban teks besar 16 pt yang nomor halamannya tersinkron otomatis.',
     },
   ],
   guru: [
@@ -80,13 +81,13 @@ export const ROLE_BENEFITS: Record<AudienceRole, RoleBenefit[]> = {
       id: 'guru-ecoprint',
       icon: 'printer',
       title: 'Format Eco-Print A4 Hemat Tinta Sekolah',
-      desc: 'Desain latar putih bersih dengan garis tegas menghasilkan fotokopi dan cetakan hitam-putih yang tajam tanpa boros toner.',
+      desc: 'Desain latar putih bersih dengan ilustrasi orisinal ramah cetak menghasilkan fotokopi dan cetakan hitam-putih yang tajam tanpa boros toner.',
     },
     {
       id: 'guru-lkpd',
       icon: 'layers',
-      title: 'Siap Pakai untuk LKPD, PR & Remedial',
-      desc: 'Tersedia 133 halaman mencakup Matematika, Bahasa Indonesia, dan Pendidikan Pancasila lengkap untuk 2 semester sesuai alur buku Kemendikbudristek.',
+      title: 'Siap Pakai untuk LKPD, PR & Uji Kemampuan',
+      desc: 'Tersedia 374 halaman (20 bab lengkap) untuk Semester 1 & 2 selaras buku Kemendikbudristek & BPIP, dilengkapi Uji Kemampuan Moci dan panduan skor (Benar × 10) di akhir setiap bab.',
     },
     {
       id: 'guru-projector',
@@ -100,45 +101,92 @@ export const ROLE_BENEFITS: Record<AudienceRole, RoleBenefit[]> = {
 export const CURRICULUM_PILLARS: CurriculumPillar[] = [
   {
     number: '01',
-    title: 'Urutan Materi Sejalan Pelajaran Sekolah',
-    desc: 'Topik latihan mengikuti alur Semester 1 dan Semester 2 di buku paket resmi Diknas, sehingga anak mengulang materi yang benar-benar sedang diajarkan guru.',
+    title: 'Rujukan Langsung Halaman Buku Siswa',
+    desc: 'Setiap subbagian kegiatan mencantumkan penanda "Buku Siswa hlm. ..." serta Tujuan Pembelajaran & Peta Belajarku di awal bab agar latihan di rumah nyambung persis dengan pelajaran sekolah.',
   },
   {
     number: '02',
     title: 'Mengacu Capaian Pembelajaran (CP) Fase A',
-    desc: 'Tingkat kesulitan, kosakata, dan bantuan visual disesuaikan dengan tahap transisi TK ke SD kelas 1 agar anak paham konsep, bukan sekadar menghafal.',
+    desc: 'Dilengkapi Pojok Info / Kotak Moci, Bahas Bahasa, Tantangan Moci, dan teks besar 16 pt yang dirancang khusus untuk fase transisi TK ke SD kelas 1 agar anak paham konsep.',
   },
   {
     number: '03',
-    title: 'Pendamping Praktis Buku Paket & LKPD Guru',
-    desc: 'Orang tua mudah mencocokkan latihan dengan bab di buku sekolah, sedangkan guru dapat memakainya langsung untuk latihan kelas, PR, maupun asesmen formatif.',
+    title: 'Terstruktur 1 Tahun Ajaran + Evaluasi Bab',
+    desc: 'Mencakup 20 bab penuh lengkap dengan Saran Jadwal Belajar Semester 1 & 2, halaman Ayo Berkarya, Jurnal Membacaku, Uji Kemampuan Moci (PG, Isian, Uraian), serta Refleksi & Paraf Orang Tua/Guru.',
   },
 ];
 
 export const CURRICULUM_BOOK_MAPPINGS: CurriculumBookMapping[] = [
   {
     subject: 'Matematika Kelas 1 SD',
-    pages: '41 Halaman',
+    pages: '8 Bab · 117 Halaman',
     officialReference:
-      'Mengacu Buku Siswa & Buku Panduan Guru Matematika Kelas 1 Kurikulum Merdeka (Kemendikbudristek)',
+      'Buku Siswa Matematika untuk SD/MI Kelas I (Kemendikbudristek, 2022), Bab 1–8',
     scope:
-      'Bilangan 1–20, Bingkai Sepuluh, penjumlahan & pengurangan bertahap, bangun datar, pola, dan pengukuran dasar.',
+      'Bilangan hingga 20 dengan Bingkai 10, penjumlahan & pengurangan bertahap, bangun datar & bangun ruang, pengukuran panjang, hingga membaca & membuat diagram.',
+    chapters: [
+      'Bab 1 · Ayo Membilang sampai dengan 10',
+      'Bab 2 · Penjumlahan sampai dengan 10',
+      'Bab 3 · Pengurangan sampai dengan 10',
+      'Bab 4 · Mengenal Bentuk',
+      'Bab 5 · Ayo Membilang sampai dengan 20',
+      'Bab 6 · Penjumlahan dan Pengurangan sampai dengan 20',
+      'Bab 7 · Mengukur Panjang Benda',
+      'Bab 8 · Mengenal Diagram',
+    ],
   },
   {
     subject: 'Bahasa Indonesia Kelas 1 SD',
-    pages: '58 Halaman',
+    pages: '8 Bab · 133 Halaman',
     officialReference:
-      'Mengacu Buku Siswa "Bahasa Indonesia: Aku Bisa!" Kelas 1 Kurikulum Merdeka (Kemendikbudristek)',
+      'Buku Siswa "Bahasa Indonesia: Aku Bisa!" untuk SD/MI Kelas I Edisi Revisi (Kemendikbudristek, 2023), Bab 1–8',
     scope:
-      'Pengenalan bunyi & suku kata bertahap (ba-bi-bu-be-bo, ka-ki-ku-ke-ko, dst.), kosakata harian, menulis huruf/kata, dan pemahaman cerita pendek.',
+      'Pengenalan bunyi & suku kata bertahap (ba-bi-bu-be-bo hingga ga-gi-gu-ge-go), tanda baca (! ? .), 4 kata ajaib, pemahaman cerita, arah & letak, serta Jurnal Membacaku.',
+    chapters: [
+      'Bab 1 · Bunyi Apa?',
+      'Bab 2 · Ayo, Bermain!',
+      'Bab 3 · Awas Kuman!',
+      'Bab 4 · Aku Bisa!',
+      'Bab 5 · Teman Baru',
+      'Bab 6 · Temanku Berbeda',
+      'Bab 7 · Aku Ingin',
+      'Bab 8 · Di Sekitar Rumah',
+    ],
   },
   {
     subject: 'Pendidikan Pancasila Kelas 1 SD',
-    pages: '37 Halaman',
+    pages: '4 Bab · 76 Halaman',
     officialReference:
-      'Mengacu Buku Panduan Pendidikan Pancasila Kelas 1 Kurikulum Merdeka (Kemendikbudristek / BPIP)',
+      'Buku Siswa Pendidikan Pancasila untuk SD/MI Kelas I (Kemendikbudristek & BPIP, 2023), Bab 1–4',
     scope:
-      'Lambang Garuda & 5 sila Pancasila, aturan di rumah dan sekolah, identitas diri & keberagaman teman, serta sikap gotong royong.',
+      'Identitas diri & menghargai teman, aturan di rumah dan sekolah, bendera Merah Putih & lagu Indonesia Raya, Garuda Pancasila & 5 sila, gotong royong, dan denah lingkungan.',
+    chapters: [
+      'Bab 1 · Aku dan Teman-Temanku',
+      'Bab 2 · Aku Patuh pada Aturan',
+      'Bab 3 · Aku Mengenal Indonesia',
+      'Bab 4 · Aku dan Lingkunganku',
+    ],
+  },
+];
+
+export const YEARLY_SCHEDULE: SemesterSchedule[] = [
+  {
+    semester: 'Semester 1',
+    period: 'Juli – Desember',
+    plan: [
+      'Matematika Bab 1–4',
+      'Bahasa Indonesia Bab 1–4',
+      'Pendidikan Pancasila Bab 1–2',
+    ],
+  },
+  {
+    semester: 'Semester 2',
+    period: 'Januari – Juni',
+    plan: [
+      'Matematika Bab 5–8',
+      'Bahasa Indonesia Bab 5–8',
+      'Pendidikan Pancasila Bab 3–4',
+    ],
   },
 ];
 
@@ -147,51 +195,82 @@ export const SUBJECT_ORDER: SubjectKey[] = ['mtk', 'bindo', 'pancasila'];
 export const SUBJECT_PREVIEWS: Record<SubjectKey, SubjectDetail> = {
   mtk: {
     key: 'mtk',
-    tabLabel: 'Matematika (41 hal)',
-    badge: 'Matematika · 41 Halaman',
-    pages: 41,
-    title: 'Berhitung Konkret & Logika Visual',
-    desc: 'Membantu anak memahami konsep bilangan hingga 20 dengan bingkai sepuluh, penjumlahan & pengurangan bertahap, bangun datar, hingga pengukuran sederhana.',
+    tabLabel: 'Matematika (8 Bab)',
+    badge: 'Matematika · 8 Bab · 117 Halaman',
+    pages: 117,
+    chaptersCount: '8 Bab',
+    title: 'Berhitung Konkret, Logika Visual & Diagram',
+    desc: 'Membantu anak menguasai bilangan 1–20 dengan Bingkai 10, penjumlahan & pengurangan bertahap, bangun datar, pengukuran panjang, hingga membaca diagram sesuai Bab 1–8 Buku Siswa Kemendikbudristek (2022).',
     imageSrc: ASSET_IMAGES.previewMtk,
-    imageAlt: 'Contoh halaman asli Worksheet Matematika Kelas 1 SD 16 pt',
+    imageAlt:
+      'Contoh halaman asli Worksheet Matematika Kelas 1 SD edisi revisi 16 pt dengan Bingkai 10 dan rujukan Buku Siswa',
     points: [
-      'Membilang, membandingkan, dan mengurutkan bilangan 1–20',
-      'Latihan penjumlahan & pengurangan visual (Bingkai 10)',
-      'Mengenal bangun datar, pola gambar, dan pengukuran panjang/waktu',
-      'Dilengkapi halaman Kunci Jawaban untuk koreksi cepat',
+      'Penanda rujukan "Buku Siswa hlm. ..." di setiap subbagian kegiatan',
+      'Dilengkapi Petunjuk Orang Tua, Bintang Belajarku, dan Tantangan Moci',
+      'Halaman Uji Kemampuan Moci (PG, Isian, Uraian) + panduan skor di tiap akhir bab',
+      'Kunci Jawaban lengkap teks besar 16 pt (Hal. 336–349) tersinkron otomatis',
+    ],
+    chapters: [
+      'Bab 1: Ayo Membilang sampai dengan 10',
+      'Bab 2: Penjumlahan sampai dengan 10',
+      'Bab 3: Pengurangan sampai dengan 10',
+      'Bab 4: Mengenal Bentuk',
+      'Bab 5: Ayo Membilang sampai dengan 20',
+      'Bab 6: Penjumlahan & Pengurangan sampai 20',
+      'Bab 7: Mengukur Panjang Benda',
+      'Bab 8: Mengenal Diagram',
     ],
   },
   bindo: {
     key: 'bindo',
-    tabLabel: 'B. Indonesia (58 hal)',
-    badge: 'Bahasa Indonesia · 58 Halaman',
-    pages: 58,
-    title: 'Membaca Suku Kata, Menulis & Memahami Cerita',
-    desc: 'Disusun bertahap mengikuti alur buku teks Kurikulum Merdeka (seperti bunyi & suku kata ba-bi-bu-be-bo, ka-ki-ku-ke-ko, hingga kalimat sederhana).',
+    tabLabel: 'B. Indonesia (8 Bab)',
+    badge: 'Bahasa Indonesia · 8 Bab · 133 Halaman',
+    pages: 133,
+    chaptersCount: '8 Bab',
+    title: 'Suku Kata Bertahap, Membaca & Menulis Lancar',
+    desc: 'Disusun persis mengikuti alur "Bahasa Indonesia: Aku Bisa!" Edisi Revisi (Kemendikbudristek, 2023) Bab 1–8: mulai dari bunyi & suku kata, tanda baca, 4 kata ajaib, hingga memahami cerita dan denah sekitar rumah.',
     imageSrc: ASSET_IMAGES.previewBindo,
-    imageAlt: 'Contoh halaman asli Worksheet Bahasa Indonesia Kelas 1 SD 16 pt',
+    imageAlt:
+      'Contoh halaman asli Worksheet Bahasa Indonesia Kelas 1 SD edisi revisi 16 pt tentang membaca suku kata',
     points: [
-      'Latihan mengenal huruf, suku kata, dan kosakata sehari-hari',
-      'Aktivitas memasangkan gambar, melengkapi kata, dan membaca cerita pendek',
-      'Ruang tulis lapang yang nyaman untuk motorik halus anak kelas 1 SD',
-      'Dilengkapi panduan singkat & Kunci Jawaban',
+      'Latihan suku kata bertahap (ba-bi-bu-be-bo hingga ga-gi-gu-ge-go) & tepuk suku kata',
+      'Pojok Bahas Bahasa, aktivitas gunting-tempel Ayo Berkarya, dan Jurnal Membacaku',
+      'Uji Kemampuan Moci di setiap akhir bab dengan ruang tulis lapang ramah motorik halus',
+      'Kunci Jawaban lengkap teks besar 16 pt (Hal. 350–364) untuk koreksi cepat',
+    ],
+    chapters: [
+      'Bab 1: Bunyi Apa?',
+      'Bab 2: Ayo, Bermain!',
+      'Bab 3: Awas Kuman!',
+      'Bab 4: Aku Bisa!',
+      'Bab 5: Teman Baru',
+      'Bab 6: Temanku Berbeda',
+      'Bab 7: Aku Ingin',
+      'Bab 8: Di Sekitar Rumah',
     ],
   },
   pancasila: {
     key: 'pancasila',
-    tabLabel: 'Pancasila (37 hal)',
-    badge: 'Pendidikan Pancasila · 37 Halaman',
-    pages: 37,
-    title: 'Karakter, Aturan & Cinta Tanah Air',
-    desc: 'Mengenalkan simbol sila Pancasila, aturan di rumah dan sekolah, keberagaman teman, serta gotong royong lewat aktivitas mencocokkan dan studi kasus ringan.',
+    tabLabel: 'Pancasila (4 Bab)',
+    badge: 'Pendidikan Pancasila · 4 Bab · 76 Halaman',
+    pages: 76,
+    chaptersCount: '4 Bab',
+    title: 'Karakter, Aturan, Simbol Negara & Gotong Royong',
+    desc: 'Mengenalkan identitas diri, aturan rumah dan sekolah, bendera Merah Putih, lagu Indonesia Raya, Garuda Pancasila & 5 sila, serta peduli lingkungan sesuai Bab 1–4 Buku Siswa Kemendikbudristek & BPIP (2023).',
     imageSrc: ASSET_IMAGES.previewPancasila,
     imageAlt:
-      'Contoh halaman asli Worksheet Pendidikan Pancasila Kelas 1 SD 16 pt',
+      'Contoh halaman asli Worksheet Pendidikan Pancasila Kelas 1 SD edisi revisi 16 pt tentang simbol dan sikap sesuai sila',
     points: [
-      'Mengenal lambang Garuda Pancasila dan penerapan 5 sila sehari-hari',
-      'Latihan membedakan sikap patuh aturan di rumah dan di sekolah',
-      'Aktivitas mengenal identitas diri, keluarga, dan keberagaman',
-      'Cocok untuk diskusi hangat bersama orang tua atau tugas LKPD guru',
+      'Memasangkan simbol sila, menarik garis sikap sesuai sila, dan studi kasus harian',
+      'Mengenal bendera Merah Putih, lagu Indonesia Raya, aturan keluarga, dan denah lingkungan',
+      'Aktivitas survei keluarga, Ayo Berkarya, Refleksi & Paraf Orang Tua/Guru',
+      'Uji Kemampuan Moci per bab + Kunci Jawaban 16 pt (Hal. 365–372)',
+    ],
+    chapters: [
+      'Bab 1: Aku dan Teman-Temanku',
+      'Bab 2: Aku Patuh pada Aturan',
+      'Bab 3: Aku Mengenal Indonesia',
+      'Bab 4: Aku dan Lingkunganku',
     ],
   },
 };
@@ -209,10 +288,10 @@ export const MOCIPDF_FEATURES: string[] = [
 ];
 
 export const FREE_PACKAGE_POINTS: string[] = [
-  '33 halaman gabungan (10 hal Matematika, 10 hal B. Indonesia, 10 hal Pancasila + pengantar)',
-  'Ukuran huruf 16 pt Eco-Print A4 yang sama persis dengan edisi lengkap',
-  'Bisa langsung dicoba di aplikasi MociPDF tanpa printer',
-  'Boleh dibagikan ke sesama orang tua atau grup sekolah',
+  '62 halaman siap cetak (Bab 1 utuh untuk 3 mapel): Matematika Bab 1 (13 hal), Bahasa Indonesia Bab 1 (18 hal), dan Pendidikan Pancasila Bab 1 (18 hal)',
+  'Dilengkapi Lembar Kunci Jawaban 16 pt tersinkron di tiap akhir bab, Uji Kemampuan Moci, Tantangan Moci, Petunjuk Orang Tua & Bintang Belajarku',
+  'Teks besar 16 pt seragam (tanpa header atas), Eco-Print A4 hemat tinta, dan bisa langsung dicoret di MociPDF tanpa printer',
+  'Boleh dicetak dan dibagikan gratis (file utuh) ke sesama orang tua, guru, atau siswa',
 ];
 
 export const FULL_PACKAGE_POINTS: Array<{
@@ -221,18 +300,19 @@ export const FULL_PACKAGE_POINTS: Array<{
   emphasis?: string;
 }> = [
   {
-    lead: '133 halaman penuh:',
-    text: 'Matematika (41 hal), Bahasa Indonesia (58 hal), Pendidikan Pancasila (37 hal)',
+    lead: '374 halaman penuh (20 Bab Lengkap):',
+    text: 'Matematika 8 Bab (117 hal), Bahasa Indonesia 8 Bab (133 hal), Pendidikan Pancasila 4 Bab (76 hal)',
   },
   {
-    text: 'Dilengkapi',
-    emphasis: 'Kunci Jawaban & Panduan Orang Tua/Guru',
+    lead: '37 halaman Kunci Jawaban teks besar 16 pt',
+    text: 'dengan nomor halaman tersinkron otomatis + Uji Kemampuan Moci & panduan skor di akhir setiap bab',
   },
   {
-    text: 'Selaras buku panduan resmi Diknas (Kemendikbudristek) Kurikulum Merdeka Kelas 1 SD',
+    text: 'Penanda "Buku Siswa hlm. ..." di tiap kegiatan selaras buku resmi Kemendikbudristek (2022/2023) & BPIP (2023) + saran jadwal Semester 1 & 2',
   },
   {
-    text: 'Bebas cetak ulang untuk anak di rumah atau siswa di kelas + akses gratis',
+    lead: 'Bonus Sertifikat Bintang Kelas 1 SD (3 Mapel)',
+    text: '+ bebas cetak ulang untuk rumah/kelas & akses gratis',
     emphasis: 'MociPDF',
   },
 ];
@@ -240,28 +320,35 @@ export const FULL_PACKAGE_POINTS: Array<{
 export const SPEC_ROWS: SpecRow[] = [
   {
     aspect: 'Acuan Kurikulum',
-    freeEdition: 'Kurikulum Merdeka Fase A · Buku Panduan Diknas',
-    fullBundle: 'Kurikulum Merdeka Fase A · Buku Panduan Diknas (2 Semester)',
+    freeEdition:
+      'Kurikulum Merdeka Fase A · Kemendikbudristek (2022/2023) & BPIP (2023)',
+    fullBundle:
+      'Kurikulum Merdeka Fase A · Kemendikbudristek (2022/2023) & BPIP (2023)',
   },
   {
     aspect: 'Jumlah Halaman',
-    freeEdition: '33 halaman (10 hal/mapel + pengantar)',
-    fullBundle: '133 halaman penuh (2 semester)',
+    freeEdition: '62 halaman siap cetak (Bab 1 utuh · 3 Mapel + Kunci)',
+    fullBundle: '374 halaman siap cetak (20 Bab · Semester 1 & 2)',
   },
   {
     aspect: 'Cakupan Mapel',
-    freeEdition: 'Matematika, B. Indonesia, Pancasila',
-    fullBundle: 'Matematika (41), B. Indonesia (58), Pancasila (37)',
+    freeEdition:
+      'Matematika Bab 1 (13), B. Indonesia Bab 1 (18), Pancasila Bab 1 (18)',
+    fullBundle:
+      'Matematika 8 Bab (117), B. Indonesia 8 Bab (133), Pancasila 4 Bab (76)',
   },
   {
-    aspect: 'Kunci Jawaban',
-    freeEdition: 'Sampel latihan untuk uji coba',
-    fullBundle: 'Tersedia lengkap untuk orang tua & guru',
+    aspect: 'Kunci Jawaban & Bonus',
+    freeEdition: '6 hal Kunci Jawaban 16 pt tersinkron di tiap akhir bab',
+    fullBundle:
+      '37 hal Kunci Jawaban 16 pt tersinkron + Sertifikat Bintang Kelas 1 SD',
   },
   {
     aspect: 'Tipografi & Cetak',
-    freeEdition: 'Huruf besar 16 pt · Eco-Print A4',
-    fullBundle: 'Huruf besar 16 pt · Eco-Print A4 hemat tinta',
+    freeEdition:
+      'Huruf besar 16 pt seragam (tanpa header atas) · Eco-Print A4',
+    fullBundle:
+      'Huruf besar 16 pt seragam (tanpa header atas) · Eco-Print A4 hemat tinta',
   },
   {
     aspect: 'Mode Tanpa Printer',
@@ -281,7 +368,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'kurikulum',
     question: 'Apakah materinya sesuai dengan Kurikulum Merdeka & buku Diknas?',
     answer:
-      'Ya. Seluruh lembar kerja Matematika, Bahasa Indonesia, dan Pendidikan Pancasila disusun mengacu langsung pada Capaian Pembelajaran Fase A Kurikulum Merdeka serta buku siswa dan buku panduan guru resmi dari Diknas (Kemendikbudristek) Kelas 1 SD.',
+      'Ya. Edisi lengkap 374 halaman (20 bab) ini disusun mengacu langsung pada Capaian Pembelajaran Fase A Kurikulum Merdeka dan buku resmi Kemendikbudristek (Matematika 2022 Bab 1–8, Bahasa Indonesia: Aku Bisa! Edisi Revisi 2023 Bab 1–8) serta Kemendikbudristek & BPIP (Pendidikan Pancasila 2023 Bab 1–4), lengkap dengan penanda "Buku Siswa hlm. ..." di setiap kegiatan.',
   },
   {
     id: 'lisensi-guru',
@@ -299,12 +386,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'font-16pt',
     question: 'Kenapa ukuran hurufnya dibuat 16 pt?',
     answer:
-      'Anak Kelas 1 SD masih berada pada fase transisi dari TK dan baru memantapkan kelancaran membaca. Ukuran huruf 16 pt membuat mata anak tidak cepat lelah dan lebih percaya diri saat membaca soal sendiri.',
+      'Anak Kelas 1 SD masih berada pada fase transisi dari TK dan baru memantapkan kelancaran membaca. Ukuran huruf 16 pt yang seragam tanpa header atas yang mengganggu membuat mata anak tidak cepat lelah dan lebih percaya diri saat membaca soal sendiri.',
   },
   {
     id: 'cara-gratis',
-    question: 'Bagaimana cara mencoba Edisi Gratis 33 Halaman dulu?',
+    question: 'Bagaimana cara mencoba Edisi Gratis 62 Halaman dulu?',
     answer:
-      'Klik tombol "Unduh Gratis 33 Halaman di Lynk.id" pada bagian atas atau Pilihan Paket (lynk.id/kangmasis/9v3e72j46p2m), atau hubungi WhatsApp Admin (0812 108 3060) jika membutuhkan bantuan.',
+      'Klik tombol "Unduh Gratis 62 Halaman di Lynk.id" pada bagian atas atau Pilihan Paket (lynk.id/kangmasis/9v3e72j46p2m) untuk mendapatkan Bab 1 utuh + Kunci Jawaban 16 pt untuk 3 mata pelajaran, atau hubungi WhatsApp Admin (0812 108 3060) jika membutuhkan bantuan.',
   },
 ];
